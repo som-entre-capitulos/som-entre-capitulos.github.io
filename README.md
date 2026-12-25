@@ -1,5 +1,7 @@
 # som-entre-capitulos.github.io
 
+Som entre Capítulos
+
 *Feito para quem encontra histórias nas músicas e músicas nas histórias.*
 
 Uma biblioteca musical independente dedicada à comunidade de fãs de fanfics LGBTQIA+.
