@@ -4,7 +4,7 @@ Som entre Capítulos
 
 *Feito para quem encontra histórias nas músicas e músicas nas histórias.*
 
-Uma biblioteca musical independente dedicada à comunidade de fãs de fanfics LGBTQIA+.
+Uma biblioteca de trilhas sonoras para quem vive intensamente as histórias.
 
 Criamos experiências musicais com apoio de inteligência artificial e curadoria humana, explorando as emoções universais que as narrativas despertam.
 
