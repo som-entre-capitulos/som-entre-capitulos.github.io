@@ -20,5 +20,6 @@ O projeto não se propõe a adaptar obras literárias específicas nem possui v�
 **Não transformamos fanfics em músicas. Transformamos em músicas aquilo que as histórias nos fazem sentir.**
 
 🎧 Toda história merece uma trilha sonora.
+Algumas histórias terminam no último capítulo. Outras viram música.
 
 🌐 https://som-entre-capitulos.github.io/
